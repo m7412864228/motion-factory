@@ -1,2 +1,5 @@
 node_modules
 out
+# Real narration never goes in git: this repo is public and CI renders a placeholder track.
+public/audio/*
+!public/audio/placeholder.mp3
