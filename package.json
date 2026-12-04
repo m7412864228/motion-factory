@@ -3,7 +3,10 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts Story out/video.mp4 --props=props.json"
+    "render": "remotion render src/index.ts Story out/video.mp4 --props=props.json",
+    "sheet": "node scripts/sheet.mjs",
+    "sources": "node scripts/sources-md.mjs",
+    "beats": "node scripts/audio-beats.mjs"
   },
   "dependencies": {
     "react": "^18.3.0",
