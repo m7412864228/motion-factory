@@ -1,6 +1,8 @@
 import {Composition} from 'remotion';
 import {Story, StoryProps} from './Story';
 import {InflationVideo} from './InflationVideo';
+import {VerticalVideo} from './vertical/VerticalVideo';
+import {GULF_INFLATION} from './vertical/theme';
 import timeline from '../props.json';
 
 const meta = timeline as unknown as StoryProps & {
@@ -26,5 +28,6 @@ export const Root: React.FC = () => (
     })}
   />
   <Composition id="Inflation" component={InflationVideo} width={1920} height={1080} fps={30} durationInFrames={2572} />
+  <Composition id="Vertical" component={VerticalVideo} width={1080} height={1920} fps={30} durationInFrames={2138} defaultProps={GULF_INFLATION} />
   </>
 );
