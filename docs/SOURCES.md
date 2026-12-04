@@ -11,7 +11,7 @@ A video is not finished until this table matches the photos actually used.
 | 04 | Laboratory broadens student's horizons | U.S. Army Combat Capabilities Development Command | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/34402227@N03/4968163345) |
 | 05 | (untitled) | Good Eye Might | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/9859070@N07/1664942102) |
 | 06 | Hospital corridor | Carlos Ebert | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/42042512@N00/2242493200) |
-| 07 | Let me see those hands | heipei | BY-SA 2.0 ([deed](https://creativecommons.org/licenses/by-sa/2.0/)) | [source](https://www.flickr.com/photos/97859317@N00/4298993568) |
+| 07 | Stethoscope Wooden Desk Doctor | allenallen1910 | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/146141712@N06/33877737565) |
 | 08 | Big MRI | Muffet | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/53133240@N00/223220955) |
 | 09 | Radiotherapie | Guy Lebègue | BY-SA 3.0 ([deed](https://creativecommons.org/licenses/by-sa/3.0/)) | [source](https://commons.wikimedia.org/w/index.php?curid=14920587) |
 | 10 | Pills | The Javorac | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/63976515@N05/6556949031) |

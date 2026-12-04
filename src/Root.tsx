@@ -1,5 +1,6 @@
 import {Composition} from 'remotion';
 import {Story, StoryProps} from './Story';
+import {InflationVideo} from './InflationVideo';
 import timeline from '../props.json';
 
 const meta = timeline as unknown as StoryProps & {
@@ -9,6 +10,7 @@ const meta = timeline as unknown as StoryProps & {
 };
 
 export const Root: React.FC = () => (
+  <>
   <Composition
     id="Story"
     component={Story}
@@ -23,4 +25,6 @@ export const Root: React.FC = () => (
       ),
     })}
   />
+  <Composition id="Inflation" component={InflationVideo} width={1920} height={1080} fps={30} durationInFrames={2572} />
+  </>
 );

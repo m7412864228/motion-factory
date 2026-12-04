@@ -89,7 +89,7 @@ const SceneView: React.FC<{scene: Scene; frames: number}> = ({scene, frames}) =>
             position: 'absolute',
             left: 84,
             right: 84,
-            bottom: 232,
+            bottom: 300,
             direction: 'rtl',
             opacity: textOpacity,
           }}
