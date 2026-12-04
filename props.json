@@ -1,7 +1,21 @@
 {
-  "audioUrl": "",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "audio": "audio/brain_orus.wav",
+  "audioVolume": 1,
   "scenes": [
-    { "text": "جيش قمبيز الضائع", "seconds": 4 },
-    { "text": "خمسين ألف جندي دخلوا الصحراء... ولم يعد أحد", "seconds": 6 }
+    {"photo": "photos/01.jpg", "start": 0.00,  "end": 3.90,  "caption": "ورم المخ", "sub": "أكتر من مية نوع مختلف", "ken": {"from": 1.06, "to": 1.16, "panX": 0.25}},
+    {"photo": "photos/02.jpg", "start": 3.90,  "end": 6.60,  "ken": {"from": 1.14, "to": 1.05, "panY": 0.2}},
+    {"photo": "photos/03.jpg", "start": 6.60,  "end": 8.83,  "ken": {"from": 1.10, "to": 1.20, "panX": -0.25}},
+    {"photo": "photos/04.jpg", "start": 8.83,  "end": 11.04, "ken": {"from": 1.18, "to": 1.08, "panX": 0.25}},
+    {"photo": "photos/05.jpg", "start": 11.04, "end": 13.60, "ken": {"from": 1.05, "to": 1.15, "panY": -0.2}},
+    {"photo": "photos/06.jpg", "start": 13.60, "end": 15.72, "ken": {"from": 1.16, "to": 1.06, "panY": 0.25}},
+    {"photo": "photos/07.jpg", "start": 15.72, "end": 19.20, "caption": "الأعراض", "sub": "صداع، غثيان، تغير في النظر، نوبات تشنج", "ken": {"from": 1.08, "to": 1.18, "panX": 0.3}},
+    {"photo": "photos/08.jpg", "start": 19.20, "end": 21.84, "ken": {"from": 1.18, "to": 1.08, "panX": -0.3}},
+    {"photo": "photos/09.jpg", "start": 21.84, "end": 24.60, "ken": {"from": 1.06, "to": 1.16, "panY": 0.3}},
+    {"photo": "photos/10.jpg", "start": 24.60, "end": 27.20, "ken": {"from": 1.16, "to": 1.06, "panX": 0.25}},
+    {"photo": "photos/11.jpg", "start": 27.20, "end": 29.90, "caption": "لو عندك عرض مستمر", "sub": "اكشف عند دكتور. المعلومات دي عامة، مش تشخيص", "ken": {"from": 1.10, "to": 1.20, "panX": -0.2}},
+    {"photo": "photos/05.jpg", "start": 29.90, "end": 32.56, "ken": {"from": 1.20, "to": 1.10, "panY": -0.25}}
   ]
 }
