@@ -16,3 +16,26 @@ A video is not finished until this table matches the photos actually used.
 | 09 | Radiotherapie | Guy Lebègue | BY-SA 3.0 ([deed](https://creativecommons.org/licenses/by-sa/3.0/)) | [source](https://commons.wikimedia.org/w/index.php?curid=14920587) |
 | 10 | Pills | The Javorac | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/63976515@N05/6556949031) |
 | 11 | Helping hands: USACE, EUCOM, USAID bring virtual health care to Albanian hospitals | USACE Europe District | BY 2.0 ([deed](https://creativecommons.org/licenses/by/2.0/)) | [source](https://www.flickr.com/photos/34728058@N08/6672122721) |
+
+# Figures on screen
+
+| Scene | Figure | Value | Source | Checked |
+|---|---|---|---|---|
+| 3 | Egypt annual CPI inflation, 2022-2025 | 13.90 / 33.88 / 28.27 / 14.07 | World Bank, indicator FP.CPI.TOTL.ZG, https://api.worldbank.org/v2/country/EGY/indicator/FP.CPI.TOTL.ZG?format=json | dataset lastupdated 2026-11-11 |
+| 2 | Basket prices (20->25, 15->18, 40->46, totals 89 and 128) | illustrative only | none - the "مثال توضيحي" badge is on screen for the whole scene | n/a |
+
+Scene 3 rounds the World Bank values to one decimal on screen (13.9 / 33.9 / 28.3 / 14.1).
+No other scene carries a number.
+
+# Audio
+
+| Track | What it is | Licence |
+|---|---|---|
+| s1-s8.wav | Orus narration, Egyptian Arabic, generated per scene by the channel owner | owner's own recording, not in this public repo |
+| public/audio/bed/bed.wav | Score bed: 55 Hz + 82.5 Hz sine drone with slow tremolo and filtered brown noise, generated locally with ffmpeg | original, synthesised for this video, no third-party rights |
+| public/audio/bed/whoosh.wav | Transition whoosh: filtered white-noise burst, generated locally | original, synthesised for this video |
+| public/audio/bed/thud.wav | Coin impact and slam thud: 58 Hz sine with a short noise transient, generated locally | original, synthesised for this video |
+
+Mix levels: the bed sits about 17 dB under the voice (bed mean -33 dB against voice mean -16 dB),
+whooshes at 0.55, thuds at 0.7-0.8, master limited to -2 dBFS true peak, about -18.7 LUFS integrated.
+Nothing here is a third-party track, so there is no attribution requirement and no claim risk.
